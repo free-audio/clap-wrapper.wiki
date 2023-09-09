@@ -15,6 +15,7 @@ new substantial development
 - Turn on `-Wall -Wextra -Wpedantic -Werror` on linux
 - Suppress CLAP Param Change events for parameters under edit
 - Implement param to/from string VST3 API
+- Output note ports in CLAP become output event queues in VST3; CLAP_EVENT_NOTE_* is transmitted out (but note expressions and MIDI are not yet)
 - Several small crash and lifecycle fixes on various OSes
 
 
