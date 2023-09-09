@@ -7,7 +7,7 @@ new substantial development
 # 0.5.0 (Sep 2023)
 
 - A substantial rework of the CMake infrastructure, making the code more library like, able to download dependencies, and more
-- Changes to allow operation as a top-level of subordinate cmake.
+- Changes to allow operation as a top-level or subordinate cmake.
 - Support for a variety of linking modes, including co-linked single products, included bundles, and standalone plugins
 - A shell for AUv2 work
 - Allow builds back to macOS 10.11; Set the default build target to 10.13
