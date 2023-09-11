@@ -8,7 +8,7 @@
 | FL Studio          | 21.0.2  | ❌         | ?         |  VST3 fails verification in plugin manager                                 |
 | Logic Pro          | 10.7.9  | ➖         | ?         |                                                                            |
 | Garage Band        | 10.4.8  | ➖         | ?         |                                                                            |
-| Reaper             | 6.82.0  | ✅         |                                                                                        |
+| Reaper             | 6.82.0  | ✅         | ?         |                                                                            |
 | Reason             | 12.6    | ❌         | ?         |  VST3 doesn't show up in plugin list                                       |
 | Renoise            | 3.4.3   | ✅         | ?         |                                                                            |
 | Studio One         | 6.2.1   | ✅         | ?         |                                                                            |
