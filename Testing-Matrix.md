@@ -36,3 +36,4 @@
 | Bitwig             | 5.0.4   | ?          |                                                                                        |
 | Reaper             | 6.82    | ?          |                                                                                        |
 | Renoise            | 3.4.3   | ?          |                                                                                        |
+| Ardour             | 7.x     | ?          |                                                                                        |
