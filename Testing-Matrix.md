@@ -17,13 +17,16 @@
 
 | DAW                | Version | VST3       |  Comment                                                                               |
 | ------------------ | ------- | ---------- | -------------------------------------------------------------------------------------- |
-| Ableton Live       | 11.3    | ?          |                                                                                        |
+| Ableton Live       | 11.3    | ✅        |                                                                                        |
 | Bitwig             | 5.0.7b  | ✅        |                                                                                        |
 | Cubase             | 12.0.70 | ?          |                                                                                        |
-| FL Studio          | 21.0.2  | ?          |                                                                                        |
+| FL Studio          | 21.0.2  | ❌         | VST3 shows error on load (possibly FL Studio doesn't support shell plugins?)          |
+| Komplete Kontrol   | 3.0.0   | ✅         |                                                                                        |
+| Maschine           | 2.17.4  | ✅         |                                                                                        |
 | Reaper             | 6.82    | ✅         |
 | Reason             | 12.6    | ?          |                                                                                        |
 | Renoise            | 3.4.3   | ?          |                                                                                        |
+| Studio One         | 5.4.1   | ✅        |                                                                                        |
 | Studio One         | 6.2.1   | ?          |                                                                                        |
 
 # Linux
