@@ -14,14 +14,14 @@
 
 # Windows
 
-| DAW                | Version | VST3       | AUv2      |  Comment                                                                   |
+| DAW                | Version | VST3       |  Comment                                                                               |
 | ------------------ | ------- | ---------- | --------- |  ------------------------------------------------------------------------- |
-| Ableton Live       | 11.3    | ?          | ?         |                                                                            |
-| Bitwig             | 5.4     | ?          | ?         |                                                                            |
-| Cubase             | 12.0.70 | ?          | ?         |                                                                            |
-| FL Studio          | 21.0.2  | ?          | ?         |                                                                            |
-| Logic Pro          | 10.7.9  | ?          | ?         |                                                                            |
-| Garage Band        | 10.4.8  | ?          | ?         |                                                                            |
-| Reason             | 12.6    | ?          | ?         |                                                                            |
-| Renoise            | 3.4.3   | ?          | ?         |                                                                            |
-| Studio One         | 6.2.1   | ?          | ?         |                                                                            |
+| Ableton Live       | 11.3    | ?          |                                                                                        |
+| Bitwig             | 5.4     | ?          |                                                                                        |
+| Cubase             | 12.0.70 | ?          |                                                                                        |
+| FL Studio          | 21.0.2  | ?          |                                                                                        |
+| Logic Pro          | 10.7.9  | ?          |                                                                                        |
+| Garage Band        | 10.4.8  | ?          |                                                                                        |
+| Reason             | 12.6    | ?          |                                                                                        |
+| Renoise            | 3.4.3   | ?          |                                                                                        |
+| Studio One         | 6.2.1   | ?          |                                                                                        |
