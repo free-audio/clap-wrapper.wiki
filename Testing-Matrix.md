@@ -27,7 +27,6 @@
 | Reason             | 12.6    | ?          |                                                                                        |
 | Renoise            | 3.4.3   | ?          |                                                                                        |
 | Studio One         | 5.4.1   | ✅        |                                                                                        |
-| Studio One         | 6.2.1   | ?          |                                                                                        |
 
 # Linux
 
