@@ -6,8 +6,8 @@
 | Bitwig             | 5.0.4   | ✅         | ?         |                                                                            |
 | Cubase             | 12.0.7  | ?          | ?         |                                                                            |
 | FL Studio          | 21.0.2  | ❌         | ?         |  VST3 fails verification in plugin manager                                 |
-| Logic Pro          | 10.7.9  | ➖         | ?         |                                                                            |
 | Garage Band        | 10.4.8  | ➖         | ?         |                                                                            |
+| Logic Pro          | 10.7.9  | ➖         | ?         |                                                                            |
 | Reaper             | 6.82    | ✅         | ?         |                                                                            |
 | Reason             | 12.6    | ❌         | ?         |  VST3 doesn't show up in plugin list                                       |
 | Renoise            | 3.4.3   | ✅         | ?         |                                                                            |
@@ -33,7 +33,7 @@
 
 | DAW                | Version | VST3       |  Comment                                                                               |
 | ------------------ | ------- | ---------- | -------------------------------------------------------------------------------------- |
+| Ardour             | 7.x     | ?          |                                                                                        |
 | Bitwig             | 5.0.4   | ?          |                                                                                        |
 | Reaper             | 6.82    | ✅         |                                                                                        |
 | Renoise            | 3.4.3   | ?          |                                                                                        |
-| Ardour             | 7.x     | ?          |                                                                                        |
