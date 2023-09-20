@@ -1,6 +1,6 @@
 The `clap-wrapper` project provides tools to run a CLAP plugin as other plugin formats in non-CLAP hosts
 and as standalone executables. Using multiple strategies and projecting into multiple formats, the project provides
-the C++ and CMake tools needed to re-deploy your CLAP, and allows a form of [clap-first](Clap-First-Dev) development.
+the C++ and CMake tools needed to re-deploy your CLAP, and allows a form of [clap-first](Wrapping-your-CLAP-%E2%80%90-A-Developer-Guide#clap-first-development) development.
 
 
 **[Core Developer Documentation](Wrapping-your-CLAP-%E2%80%90-A-Developer-Guide)** explains how to use the wrapper system and
