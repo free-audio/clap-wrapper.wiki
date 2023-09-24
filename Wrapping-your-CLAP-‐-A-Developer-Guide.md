@@ -1,3 +1,13 @@
+- [Overview](#overview)
+- [How the `clap-wrapper` finds your CLAP](#how-the--clap-wrapper--finds-your-clap)
+- [Using CMake to build the clap-wrapper](#using-cmake-to-build-the-clap-wrapper)
+  * [Locating Subordinate SDKs](#locating-subordinate-sdks)
+- [The Standalone Applications](#the-standalone-applications)
+- [clap-first development](#clap-first-development)
+- [Status as of Sep 24, 2023](#status-as-of-sep-24--2023)
+
+<!-- https://ecotrust-canada.github.io/markdown-toc/ -->
+
 # Overview
 
 The `clap-wrapper` project provides a set of tools which allow CLAP plugin authors
