@@ -1,4 +1,11 @@
-t/k
+# Overview
+
+The `clap-wrapper` project provides a set of tools which allow CLAP plugin authors
+to present their plugins to hosts which do not support the CLAP protocol. It accomplishes
+this by creating a plugin which presents an appropriate host protocol (VST3, AUv2, etc...)
+and translating that protocol with the best possible fidelity to your CLAP plugin. In short
+the `clap-wrapper` acts as a clap host to your plugin, and as a foreign protocol plugin to
+the host in question.
 
 ```mermaid
 flowchart TD
@@ -8,6 +15,12 @@ flowchart TD
     C -->D[Your CLAP]
     end
 ```
+
+We have implemented the `clap-wrapper` project with multiple methods of loading, locating,
+hosting, and running your CLAP. This page serves as developer documentation for using and
+deploying `clap-wrapper` to re-host your CLAP in other protocols.
+
+# Step One: How the `clap-wrapper` finds your CLAP
 
 ```mermaid
 flowchart TD
