@@ -16,11 +16,17 @@ flowchart TD
     end
 ```
 
+The `clap-wrapper` also provides extensive `CMake` support to allow you to build and 
+deploy your wrapped CLAP in a variety of contexts. The `clap-wrapper` project also 
+provides simple standalone executables which can re-house your clap as an application.
+
 We have implemented the `clap-wrapper` project with multiple methods of loading, locating,
-hosting, and running your CLAP. This page serves as developer documentation for using and
+hosting, and running your CLAP. 
+
+This page serves as developer documentation for using and
 deploying `clap-wrapper` to re-host your CLAP in other protocols.
 
-# Step One: How the `clap-wrapper` finds your CLAP
+# How the `clap-wrapper` finds your CLAP
 
 ```mermaid
 flowchart TD
@@ -49,33 +55,22 @@ flowchart TD
     end
 ```
 
+# Using CMake to build the clap-wrapper
 
-## clap-first development
+## Locating Subordinate SDKs
+
+# The Standalone Applications
+
+# clap-first development
 
 foo
 
+# Status as of Sep 24, 2023
 
 
-### CLEANTHIS UP OLD README.md
 
 
-
-## General Idea
-
-This project does provide:
-- a standalone wrapper that dynamically loads an installed CLAP
-- a CMAKE library to make use of wrapper specific extensions
-- a library that is statically linked to a CLAP plugin by simple CMake function call
-
-It exposes the entrypoints for different Audio Plugin standards and their interfaces and maps them quite immediately to the CLAP in the same binary (this might be dynamic later on). The code locates the CLAP entrypoint and uses it from a host perspective and translates all information and events to a different Audio Standard.
-
-The CLAP community calls this a PALCer or a CLAP-as-X wrapper.
-
-## Status
-
-Currently this works on Windows, macOS and Linux and it will always try to load a .clap with the same name as the .vst3 from the CLAP folders. It does this by taking also the parent folder into account, so a vendor name can be matched and finally searches through the first level of subdirectories in the CLAP folders.
-
-If not found, it returns a nullptr and the host will not load it.
+** BELOW STILL NEEDS TO BE CLEANED UP AND REWRITTEN FROM OLD README **
 
 ## How to build
 
