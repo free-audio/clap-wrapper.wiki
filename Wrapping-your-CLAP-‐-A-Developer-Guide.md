@@ -1,5 +1,40 @@
 t/k
 
+```mermaid
+flowchart TD
+    A[Plugin Host] -->|API - VST3, AUv2, etc| B(API Implementation)
+    subgraph cw[ ]
+    B --> C(API to CLAP translation)
+    C -->D[Your CLAP]
+    end
+```
+
+```mermaid
+flowchart TD
+    subgraph cw[plugin.vst3]
+    B(Wrapper Init) --> C(Search Clap Paths for 'plugin.clap')
+    end
+    subgraph yc[plugin.clap]
+    C -->D[clap_entry]
+    end
+```
+
+```mermaid
+flowchart TD
+    subgraph cw[plugin.vst3]
+    B(Wrapper Init) --> C(dlopen self for `clap_entry`)
+    C -->D[clap_entry]
+    end
+```
+
+```mermaid
+flowchart TD
+    subgraph cw[plugin.vst3 - macOS Bundle]
+    B(Wrapper Init) --> C(Search Bundle PlugIns)
+    C -->D(load CLAP from Bundle Plugins)
+    D -->E[clap_entry]
+    end
+```
 
 
 ## clap-first development
