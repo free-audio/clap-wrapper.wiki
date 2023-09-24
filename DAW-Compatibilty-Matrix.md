@@ -19,7 +19,7 @@
 | ------------------ | ------- | ---------- | -------------------------------------------------------------------------------------- |
 | Ableton Live       | 11.3    | ✅        |                                                                                        |
 | Bitwig             | 5.0.7b  | ✅        |                                                                                        |
-| Cubase             | 12.0.70 | ?          |                                                                                        |
+| Cubase             | 12.5.x | ✅           |                                                                                        |
 | FL Studio          | 21.0.2  | ❌         | VST3 shows error on load (possibly FL Studio doesn't support shell plugins?)          |
 | Komplete Kontrol   | 3.0.0   | ✅         |                                                                                        |
 | Maschine           | 2.17.4  | ✅         |                                                                                        |
