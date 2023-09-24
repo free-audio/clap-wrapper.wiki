@@ -29,6 +29,8 @@ flowchart TD
 The `clap-wrapper` also provides extensive `CMake` support to allow you to build and 
 deploy your wrapped CLAP in a variety of contexts. The `clap-wrapper` project also 
 provides simple standalone executables which can re-house your clap as an application.
+Finally, the `clap-wrapper` provides a set of clap extensions and factories which allow
+your clap to configure the way it is wrapped.
 
 We have implemented the `clap-wrapper` project with multiple methods of loading, locating,
 hosting, and running your CLAP. 
@@ -37,6 +39,20 @@ This page serves as developer documentation for using and
 deploying `clap-wrapper` to re-host your CLAP in other protocols.
 
 # How the `clap-wrapper` finds your CLAP
+
+The single most important question in deploying the `clap-wrapper` is determining how your
+wrapped plugin finds your original clap and its associated `clap-entry`. Broadly you have
+two choices
+
+1. Your wrapper instance is a 'thin' wrapper which searches the filesystem for the wrapped CLAP
+using a variety of techniques to determine the name and the path. This makes very light generic
+wrappers, but also can prove fragile if the wrapper is present but the underlying clap is moved or removed.
+
+2. Your wrapper instance is a 'thick' wrapper which contains both the wrapper code and entry point and the code 
+and entry point for your clap linked into the same dll or bundle. This makes for wrapped products which are robust standalone
+plugins, but creates larger plugins and requires your build system cooperate with the wrapper project.
+
+## The 'thin' pattern and lookup rules
 
 ```mermaid
 flowchart TD
@@ -47,6 +63,8 @@ flowchart TD
     C -->D[clap_entry]
     end
 ```
+
+## The 'thick' pattern
 
 ```mermaid
 flowchart TD
@@ -65,11 +83,33 @@ flowchart TD
     end
 ```
 
-# Using CMake to build the clap-wrapper
+# Using CMake and wrapper extensions to build and configure the clap-wrapper
 
 ## Locating Subordinate SDKs
 
-# The Standalone Applications
+## 'Thin' builds
+
+## 'Thick' builds
+
+## Using the `clap-wrapper` extensions in your CLAP
+
+The wrapper will only use CLAP features and should be sufficent for 99% of the plugins out there, but sometimes vendor specific contracts have to be exposed. For instance, you may want to pick a VST3 TUID or configure midi ports or note expressions. We are taking the
+strategy that these features are exposed through CMake in some cases and through extensions in others.
+
+Each of the plugin-specific CMake flags and extensions are documented in the [Particular Formats](Particular-Formats) section below. To link the extensions to your CLAP use the following CMake fragment.
+
+```cmake
+add_subdirectory("clap-wrapper" EXCLUDE_FROM_ALL)
+target_link_libraries(${project} PRIVATE clap-wrapper-extensions)
+```
+
+# Particular Formats
+
+## VST3
+
+## AUv2
+
+## Standalones
 
 # clap-first development
 
@@ -119,19 +159,5 @@ The VST3 binary can be placed into the VST3 plugin folders. When the VST3 host o
 with the exact same name in the CLAP folders. If the binary is placed as `{VST3-Pluginfolder}/vendorname/plugin.vst3` it will look 
 at `{CLAP-Pluginfolder}/plugin.clap` and also `{CLAP-Pluginfolder}/vendorname/plugin.clap`. It automatically translates all functions to VST3 then.
 
-## But the vendor specifics I am using...
 
-The wrapper will only use CLAP features and should be sufficent for 99% of the plugins out there, but sometimes vendor specific contracts have to be exposed. Therefore there will be clap extensions to optionally access things like property inquiries. (TODO: naming of those extensions). If present, the wrapper will call those extensions and pass information into and outof the plugin.
-There are already VST3 specific extension to support the declaration of already published VST3 UUIDs, number of MIDI channels and other things.
-
-As a plugin developer, you can use the extensions by adding the `clap-wrapper-extensions` library by adding this to your own CMakeLists.txt:
-
-```cmake
-add_subdirectory("clap-wrapper" EXCLUDE_FROM_ALL)
-target_link_libraries(${project} PRIVATE clap-wrapper-extensions)
-```
-
-## But...
-
-..yes, you're probably right - lets discuss. :)
 
