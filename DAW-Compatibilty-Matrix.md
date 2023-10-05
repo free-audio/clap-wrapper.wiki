@@ -5,7 +5,7 @@
 | Ableton Live       | 11.3    | ✅         | ?         |                                                                            |
 | Bitwig             | 5.0.4   | ✅         | ?         |                                                                            |
 | Cubase             | 12.0.7  | ?           | ➖        |                                                                           |
-| FL Studio          | 21.0.2  | ✅         | ?         |                                                                            |
+| FL Studio          | 21.0.2  | ?         | ?         |                                                                            |
 | Garage Band        | 10.4.8  | ➖         | ?         |                                                                            |
 | Logic Pro          | 10.7.9  | ➖         | ?         |                                                                            |
 | Reaper             | 6.82    | ✅         | ?         |                                                                            |
@@ -20,7 +20,7 @@
 | Ableton Live       | 11.3    | ✅        |                                                                                        |
 | Bitwig             | 5.0.7b  | ✅        |                                                                                        |
 | Cubase             | 12.5.x | ✅           |                                                                                        |
-| FL Studio          | 21.0.2  | ❌         | VST3 shows error on load (possibly FL Studio doesn't support shell plugins?)          |
+| FL Studio          | 21.0.2  | ✅         |                                                                                        |
 | Komplete Kontrol   | 3.0.0   | ✅         |                                                                                        |
 | Maschine           | 2.17.4  | ✅         |                                                                                        |
 | Reaper             | 6.82    | ✅         |
