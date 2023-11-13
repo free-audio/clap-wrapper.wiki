@@ -30,17 +30,19 @@ target_add_vst3_wrapper(TARGET ${VST3_TARGET}
 
 ## Step Three: Reload your cmake and build
 
-You can now build your _vst3 target and a working VST3 should results
+You can now build your `${PROJECT_NAME}_vst3` target and a working VST3 will result. The VST3 will try to load your CLAP
+from the default CLAP locations, so to work will need the underlying CLAP installed or in your `CLAP_PATH` search path.
 
 # What Next
 
-The above quick guide misses quite a few items namely
+The wrapper does way more than this. This quick start misses some of our more interesting options, namely:
 
 1. It doesn't create a standalone
 2. It doesn't create an AUv2 on macOS
 3. The VST3 loads the resulting CLAP dynamically; but there are other strategies to make fully self contained plugins
+4. You can configure a variety of VST3 and AUv2 options like your IDs and features either through CMake or through extensions.
 
-Each of these are in our developer documentation, or will be soon. 
+Each of these are in our expanded developer documentation (Under development). 
 
 
 
