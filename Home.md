@@ -8,7 +8,7 @@ There are two ways to use the wrapper. You can integrate the wrapper into your c
 targets, or you can build a CLAP through some other mechanism then have a standalone CMake project to build your wrappers. We have
 quick start guides for both
 
-- [Quick Start: Integrating into a CMake which builds a CLAP]()
+- [Quick Start: Integrating into a CMake which builds a CLAP](Quick-Start-Guide-(Integrated))
 - [Quick Start: Setting up a CMake to wrap a CLAP built elsewhere](Quick-Start-Guide-(Separate-Project))
 
 ## Core Documentation
