@@ -5,9 +5,9 @@ new substantial development
 
 # 0.9.0 (Apr 2024)
 
--VST3 wrapper feature complete (Context menu support added).
--AUv2 wrapper feature complete.
--Standalone working, in progress.
+- VST3 wrapper feature complete (Context menu support added) 
+- AUv2 wrapper feature complete 
+- Standalone working, in progress 
 
 # 0.8.0 (Mar 2024)
 
