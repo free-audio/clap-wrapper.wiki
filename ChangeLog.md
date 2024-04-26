@@ -3,6 +3,12 @@ The clap wrapper is still an undergoing project, and we are not yet at a 1.0 rel
 In August 2023, we started the process of tagging checkpoint versions either as we reached internal milestones or before we began
 new substantial development
 
+# 0.9.0 (Apr 2024)
+
+-VST3 wrapper feature complete (Context menu support added).
+-AUv2 wrapper feature complete.
+-Standalone working, in progress.
+
 # 0.8.0 (Mar 2024)
 
 - Check active state before querying latency. Issue 229 by @Schroedingers-Cat
