@@ -3,6 +3,23 @@ The clap wrapper is still an undergoing project, and we are not yet at a 1.0 rel
 In August 2023, we started the process of tagging checkpoint versions either as we reached internal milestones or before we began
 new substantial development
 
+# 0.8.0 (Mar 2024)
+
+- Check active state before querying latency. Issue 229 by @Schroedingers-Cat
+- VST3 programs / MIDI Program Changes
+- fixed release build issues
+- CMake Project Version reflected in version struct for CLAP host
+- IMIDIMapping wasn't correctly used in VST3 wrapper
+
+# 0.7.0 (Feb 2024)
+
+- Audio Unit v2 (AUv2) wrapper is completed
+- Uses CLAP 1.2.0 now
+- Hostnames for different wrapper flavors are fixed
+- fixed Cocoa namespaces clashes
+- better unicode path handling on Windows
+- Standalone App on Windows is now a proper application
+- Various small bugfixes and improvements
 
 # 0.5.0 (Sep 2023)
 
