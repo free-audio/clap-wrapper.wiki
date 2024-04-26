@@ -6,7 +6,7 @@
 | Bitwig             | 5.0.4   | ✅         | ➖         |                                                                            |
 | Cubase             | 12.0.7  | ✅         | ➖        |                                                                           |
 | FL Studio          | 21.1.   | ✅         | ✅        |                                                                            |
-| Garage Band        | 10.4.8  | ➖         | ?         |                                                                            |
+| Garage Band        | 10.4.8  | ➖         | ✅         |                                                                            |
 | Logic Pro          | 10.7.9  | ➖         | ✅         |                                                                            |
 | Reaper             | 6.82    | ✅         | ?         |                                                                            |
 | Reason             | 12.6    | ❌         | ?         |  VST3 doesn't show up in plugin list                                       |
