@@ -24,7 +24,7 @@
 | Komplete Kontrol   | 3.0.0   | ✅         |                                                                                        |
 | Maschine           | 2.17.4  | ✅         |                                                                                        |
 | Reaper             | 6.82    | ✅         |
-| Reason             | 12.6    | ?          |                                                                                        |
+| Reason             | 12.7    | ✅          |                                                                                        |
 | Renoise            | 3.4.3   | ✅          |                                                                                        |
 | Studio One         | 5.4.1   | ✅        |                                                                                        |
 | Studio One         | 6.2.1   | ✅        |                                                                                        |
