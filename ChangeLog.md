@@ -3,6 +3,22 @@ The clap wrapper is still an undergoing project, and we are not yet at a 1.0 rel
 In August 2023, we started the process of tagging checkpoint versions either as we reached internal milestones or before we began
 new substantial development
 
+# 0.10.0 (July 2024)
+
+- Add ARA support to the VST3 wrapper. If your underlying CLAP implements the ARA extension, your wrapped VST3 will correctly 
+  wrap the ARA API
+- Add a small example of a clap plugin which builds self contained VST3, AUv2, etc...; build this in our CI pipeline as a test.
+- Fix an off-by-one error in VST3 stepped params
+- Fix a set of AUv2 crashes for plugins which do not implement the `gui` extension
+- Add a build time option for the wrapper to statically locate `clap_entry` as opposed to via `dlopen` on self or remote clap.
+
+# 0.9.1 (May 2024)
+
+- Fixed to support VST3 program changes
+- Implement offline processing for clap
+- Implement the IsRecording flag for AUv2
+- Allow child NSView to resize wrapper in AUv2
+
 # 0.9.0 (Apr 2024)
 
 - VST3 wrapper feature complete (Context menu support added) 
