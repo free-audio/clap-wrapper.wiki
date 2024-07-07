@@ -3,6 +3,13 @@ The clap wrapper is still an undergoing project, and we are not yet at a 1.0 rel
 In August 2023, we started the process of tagging checkpoint versions either as we reached internal milestones or before we began
 new substantial development
 
+# 0.10.1 (July 2024)
+
+- Include one ARA cleanup commit for the VST3
+- Only set `CMAKE_MSVC_RUNTIME_LIBRARY` (to static) if it is not set, allowing parent `CMakeLists` to make their own choice
+- Include `timer.cpp` on Linux for VST3 SDK versions 3.7.9 or newer
+- Update the version in CMakeLists.txt (in 0.10.0 it was still 0.9.2; now it is 0.10.1)
+
 # 0.10.0 (July 2024)
 
 - Add ARA support to the VST3 wrapper. If your underlying CLAP implements the ARA extension, your wrapped VST3 will correctly 
