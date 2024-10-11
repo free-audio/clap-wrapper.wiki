@@ -3,6 +3,47 @@ The clap wrapper is still an undergoing project, and we are not yet at a 1.0 rel
 In August 2023, we started the process of tagging checkpoint versions either as we reached internal milestones or before we began
 new substantial development
 
+# 0.11.0 (October 2024 - under preparation; this draft changelog entry is as-of next f898db307fd81500b130088b2668bc2b5800ea07)
+
+- Windows Standalone substantial improvements
+   - The Windows Standalone has a complete refactor
+   - An audio/midding settings screen is in place
+   - builds with various compilers and compiler versions
+   - Properly defines unicode, handles UTF16 files
+   - correctly factor CMake to not leak NOMINMAX, etc..
+   - complies without warning even at high warning levels
+
+- VST3
+   - Implement API points required for the VST3 in Ardour on Linux
+   - Implement Steinberg::IPlugViewContentScaleSupport properly for scaling on Linux/Win
+   - Implement SingleComponentEffect::getBusInfo to respond earlier, fixing an Ardour crash
+   - clap param_refresh forces accurate VST3 parameter refresh
+   - Correctly convert UTF8/UTF16 for internal strings, allowing clap parameter names with extended charsets to work in VST3
+   - Fix an off-by-one error in stepped value conversions reflecting as VST3 stepped parameters
+
+- AUV2
+   - Allow a user specified INSTRUMENT_TYPE
+   - Allow several strategies for constructing the AUV2 state stream, including one which allows compatibility with
+     ausdk examples and another allowing compatibility with JUCE AUv2
+   - Make the host name reported by the plugin consistent with the VST3
+   - Fix a memory double-free in host get name.
+   - clap param_refresh forces accurate AUv2 parameter refresh
+   - AUv2 request resize makes host window resize
+   - the MACOSX_EMBEDDED_CLAP option also uses that clap for plist creation
+
+- Other wrapper fixes
+   - request_resize doesn't block on can_resize
+   - Mac standalone timer halts properly avoiding a crash-on-exit
+
+- CMake and C++ infrastructure
+   - Update CPM to 0.40.2
+   - Update fit to 11.0
+   - Set flags correctly for C++ 20 builds
+   - Change clap wrapper private/public flags to avoid Werror etc leaking to upstream targets
+   - Support CMAKE_UNITY builds
+   - All stand-alonee accurately set OUTPUT_NAME cmake property
+
+
 # 0.10.1 (July 2024)
 
 - Include one ARA cleanup commit for the VST3
