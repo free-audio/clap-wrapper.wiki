@@ -9,7 +9,7 @@ new substantial development
 
 - Windows Standalone substantial improvements
    - The Windows Standalone has a complete refactor
-   - An audio/midding settings screen is in place
+   - An audio/midi settings screen is in place
    - builds with various compilers and compiler versions
    - Properly defines unicode, handles UTF16 files
    - correctly factor CMake to not leak NOMINMAX, etc..
