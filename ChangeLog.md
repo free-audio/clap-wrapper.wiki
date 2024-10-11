@@ -40,7 +40,7 @@ new substantial development
 
 - CMake and C++ infrastructure
    - Update CPM to 0.40.2
-   - Update fit to 11.0
+   - Update fmt to 11.0
    - Set flags correctly for C++ 20 builds
    - Change clap wrapper private/public flags to avoid Werror etc leaking to upstream targets
    - Support CMAKE_UNITY builds
