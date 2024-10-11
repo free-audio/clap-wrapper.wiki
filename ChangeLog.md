@@ -16,7 +16,8 @@ new substantial development
    - complies without warning even at high warning levels
 
 - VST3
-   - Implement API points required for the VST3 in Ardour on Linux
+   - Test the VST3 extensively with linux hosts, and adjust
+   - Implement several API points required for the VST3 in Ardour
    - Implement Steinberg::IPlugViewContentScaleSupport properly for scaling on Linux/Win
    - Implement SingleComponentEffect::getBusInfo to respond earlier, fixing an Ardour crash
    - clap param_refresh forces accurate VST3 parameter refresh
