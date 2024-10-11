@@ -3,7 +3,9 @@ The clap wrapper is still an undergoing project, and we are not yet at a 1.0 rel
 In August 2023, we started the process of tagging checkpoint versions either as we reached internal milestones or before we began
 new substantial development
 
-# 0.11.0 (October 2024 - under preparation; this draft changelog entry is as-of next f898db307fd81500b130088b2668bc2b5800ea07)
+# 0.11.0 (October 2024)
+
+**0.11.0 is under preparation; this draft changelog entry is as-of next f898db307fd81500b130088b2668bc2b5800ea07**
 
 - Windows Standalone substantial improvements
    - The Windows Standalone has a complete refactor
