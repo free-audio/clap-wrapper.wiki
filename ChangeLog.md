@@ -32,6 +32,7 @@ new substantial development
    - Fix a memory double-free in host get name.
    - clap param_refresh forces accurate AUv2 parameter refresh
    - AUv2 request resize makes host window resize
+   - Remove some unused code which would create a harmless class warning when validating
    - the MACOSX_EMBEDDED_CLAP option also uses that clap for plist creation
 
 - Other wrapper fixes
