@@ -5,8 +5,6 @@ new substantial development
 
 # 0.11.0 (October 2024)
 
-**0.11.0 is under preparation; this draft changelog entry is as-of next f898db307fd81500b130088b2668bc2b5800ea07**
-
 - Windows Standalone substantial improvements
    - The Windows Standalone has a complete refactor
    - An audio/midi settings screen is in place
@@ -38,6 +36,7 @@ new substantial development
 - Other wrapper fixes
    - request_resize doesn't block on can_resize
    - Mac standalone timer halts properly avoiding a crash-on-exit
+   - The metadata in the `clap_host_t*` object is more accurate in several situations
 
 - CMake and C++ infrastructure
    - Update CPM to 0.40.2
