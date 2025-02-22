@@ -11,7 +11,7 @@ which got widely used and helped us find many edge case bugs and finalize severa
 - Format Specific Changes. Major fixes in **bold**
   - **AUv2: Correct a problem in ChangeStreamFormat which set sample rate incorrectly**
   - **VST3: Create platform-consistent CID from clap id on macOS, linux, and windows. Prior versions created inconsistent CID byte ordering**
-  - AUv2: Fix a crash-creating lifetime problem with a parameter name CFString when parameter rescans happen
+  - **AUv2: Fix a crash-creating lifetime problem with a parameter name CFString when parameter rescans happen**
   - AUv2: Eject clap features as AUv2 tags in the Info.plist
   - VST3: Call clap `reset` when vst3 processing stops
   - VST3: Substantially the implementation of param flush
