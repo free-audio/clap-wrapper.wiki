@@ -14,7 +14,7 @@ which got widely used and helped us find many edge case bugs and finalize severa
   - **AUv2: Fix a crash-creating lifetime problem with a parameter name CFString when parameter rescans happen**
   - AUv2: Eject clap features as AUv2 tags in the Info.plist
   - VST3: Call clap `reset` when vst3 processing stops
-  - VST3: Substantially the implementation of param flush
+  - VST3: Substantially improve the implementation of param flush
   - VST3: Correctly respond to bus layout requests with audio-ports (but not with multi-configuration apis yet)
   - VST3: Convert PolyAT to clap MIDI messages if no note-expression wrapper support found
   - Standalone (all platforms): Use the current default device not default default device sample rate when starting the standalone
