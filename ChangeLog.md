@@ -3,6 +3,40 @@ The clap wrapper is still an undergoing project, and we are not yet at a 1.0 rel
 In August 2023, we started the process of tagging checkpoint versions either as we reached internal milestones or before we began
 new substantial development
 
+# 0.12.0 (February 2025)
+
+v0.12.0 is the clap-wrapper version we used to power [six sines](https://github.com/baconpaul/six-sines), a small PM/FM/RM synth
+which got widely used and helped us find many edge case bugs and finalize several features.
+
+- Format Specific Changes. Major fixes in **bold**
+  - **AUv2: Correct a problem in ChangeStreamFormat which set sample rate incorrectly**
+  - **VST3: Create platform-consistent CID from clap id on macOS, linux, and windows. Prior versions created inconsistent CID byte ordering**
+  - AUv2: Fix a crash-creating lifetime problem with a parameter name CFString when parameter rescans happen
+  - AUv2: Eject clap features as AUv2 tags in the Info.plist
+  - VST3: Call clap `reset` when vst3 processing stops
+  - VST3: Substantially the implementation of param flush
+  - VST3: Correctly respond to bus layout requests with audio-ports (but not with multi-configuration apis yet)
+  - VST3: Convert PolyAT to clap MIDI messages if no note-expression wrapper support found
+  - Standalone (all platforms): Use the current default device not default default device sample rate when starting the standalone
+  - Standalone (macOS): add support for a macOS icon file
+  - Standalone (macOS): Setup the gui resize handler early enough in the lifecycle to allow resizing
+  - Standalone (all platforms): Modify logging so it is off-by-default in release and generally cleaner in debug
+
+- CLAP First CMake Support
+  - Introduce a simple cmake idiom for 'clap-first' programming
+  - 'clap-first' encourages you to make your clap as a static library, and then the clap wrapper uses that library
+    plus a small entry point file to generate a CLAP, VST3, AUv2, Standalone and in the future other formats
+  - For documentation consult [make_clapfirst.cmake](https://github.com/free-audio/clap-wrapper/blob/main/cmake/make_clapfirst.cmake)
+    or look at the the test in `tests/clapfirst` or the `six-sines` project linked above
+
+- Code Cleanup and Small Fixes
+  - CMake: If target 'fmt' already exists, use that rather than trying to locally resolve fmt
+  - C++ (Linux): Add a range guard to sha1.cpp which could trip up some versions of gcc14 into creating a specious warning
+  - C++ (Linux): Remove some extra semicolons which ejected an error in pedantic mode with recent gcc
+  - Standalone (Linux): Change a deprecated GTK flag to the modern version
+  - Standalone (macOS): Rename the AppDelegate class to ClapWrapperAppDelegate to avoid name clashes at link time
+  - CMake (macOS/Linux): Fix the copy-after-build rules; introduce CLAP copy-after-build
+  
 # 0.11.0 (October 2024)
 
 - Windows Standalone substantial improvements
