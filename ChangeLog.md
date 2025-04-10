@@ -3,6 +3,28 @@ The clap wrapper is still an undergoing project, and we are not yet at a 1.0 rel
 In August 2023, we started the process of tagging checkpoint versions either as we reached internal milestones or before we began
 new substantial development
 
+# 0.12.1 (April 2025)
+
+v0.12.1 is a small point release with fixes found as several other products start to use and deploy on 0.12.0
+
+
+- CMake and Build issues
+   - clean up `PROJECT_IS_TOP_LEVEL` defaults and cmake options
+   - fix a `FMT_HEADER_ONLY` define inconsistency
+   - fix a problem with `DEBUG_POSTFIX` and RtAudio on windows
+   - Collection of `std::filesystem` related changes and refactors on windows
+   - Add 'extern "C"' declarations around the clap wrapper vst3 and auv2 extensions.
+
+- Format specific changes
+   - Standalone successfully passes mono inputs to stereo channels in audio path.
+   - VST3 can be a folder-bundle or single-file VST3 on windows when using clap-first cmake
+   - Improve the mac standalone startup so that plugin creation happens after ApplicationDidFinishLaunching,
+     which stops some occasional startup hangs or inconsistencies with cocoa activation
+
+- Small fixes
+   - Call param flush appropriately in the clap first distortion example
+
+
 # 0.12.0 (February 2025)
 
 v0.12.0 is the clap-wrapper version we used to power [six sines](https://github.com/baconpaul/six-sines), a small PM/FM/RM synth
