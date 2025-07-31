@@ -3,6 +3,39 @@ The clap wrapper is still an undergoing project, and we are not yet at a 1.0 rel
 In August 2023, we started the process of tagging checkpoint versions either as we reached internal milestones or before we began
 new substantial development
 
+# 0.13.0 (July 2025)
+
+
+0.13.0 includes a set of new extensions and bugfixes, especially for threading
+edge cases, which have arisen as we used the wrapper in more production environments.
+
++ Important Fixes
+   + AUv2 - fix a couple of crashes which can occur after close with an order of
+     operations and use after free due to autorelease pool.
+   + AUv2 - fix a memory error with very long clap param names in some hosts
+   + AUv2 - fix a problem with the audio thread sometimes calling
+     parameter value_to_text, which is main thread only
+   + VST3 - make `request_resize` match the CLAP `[thread-safe]` requirement while
+     still meeting the VST3 `[main thread]` requirement.
+   + All Hosts - fix a race condition for many-thread plugins with request callback
+   + Handle a variety of null cases when the subordinate CLAP fails to initalize
+     or produces an invalid factory result.
+   + Handle `nullptr` in `clap_audio_port_info.port_type` appropriately
+
++ New Features
+   + Add the VST3 Gain Reduction extension and map it to the draft clap
+     `gain_adjustment_metereing` extension
+
++ Smaller Fixes
+   + Use `CMAKE_SYSTEM_PROCESSOR` to accurately house VST3 directories when using
+     windows and linux VST3 bundles (rather than default to x86_64)
+   + Silence warnings when parent projects also contain `fmt` library
+   + Resilient apple builds if `CMAKE_OSX_DEPLOYMENT_TARGET` is unset
+   + VST3 wrapper correctly sets `CLAP_TRANSPORT_HAS_SECONDS_TIMELINE` and
+     `_BEAT_`
+   + A variety of windows build time fixes, including CMake support for `CLangCL`
+     (Microsoft front end to clang) and for correct linkage with newer windows SDKs
+
 # 0.12.1 (April 2025)
 
 v0.12.1 is a small point release with fixes found as several other products start to use and deploy on 0.12.0
