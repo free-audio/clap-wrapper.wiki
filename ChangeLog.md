@@ -3,8 +3,51 @@ The clap wrapper is still an undergoing project, and we are not yet at a 1.0 rel
 In August 2023, we started the process of tagging checkpoint versions either as we reached internal milestones or before we began
 new substantial development
 
-# 0.13.0 (July 2025)
+# 0.14.0 (March 2026)
 
+0.14.0 contains a set of fixes and improvements to all formats. 
+
+- General:
+  - Implement clap-first cmake RESOURCE_DIRECTORY for copying into macOS bundles
+  - Correctly scope the use of `-fno-char_t` etc... to C++/ObjC++ only 
+  - Adjust file formatting to consistently bind * to pointer variables. Move
+  to clang-format 21
+
+- VST3:
+  - Make all output busses have the vst3 flag `kMain` even if the clap has only one main.  CLAP requires only
+one main output, VST3 is amibugous on the matter, but StudioOne makes non-main output vst3 non-activatable.
+  - Move to SDK 3.8.0 as default SDK
+  - Fix a thread-safety issue with `host::request_restart`
+  - Fix a crash caused by mis-checking NULL strings in descriptors
+  - Implement `clap_host_track_info` as a passthrough to VST3 track info API
+  - Fix a malformed directory name when building Windows VST3 as a bundle as opposed to single file
+  - Run the VST3 validator in CI
+  - Fix several memory leaks involving memory which wasn't freed when plugins were destroyed.
+
+- AUV2:
+  - Add an extension allowing you to specify your parameter ordering, allowing you to preserve logic automation when
+adding clap parameters between versions. Consult the documentation in `auv2.h` for how to enable and use this.
+  - Correct use of Indexed and HighResolution parameter flags
+  - Run `auval` in our CI environment
+  - Modify the cmake rules such that the CMAKE subtype and isntrument type
+  are used if working with an embedded clap which doesn't implement the
+  wrapper auv2 extension
+
+- Standalone:
+  - Implement host request restart
+  - Linux: Re-implmeent gui driver as pure X11/epoll, removing GTK dependency.
+         0.14 still has GTK available as a build time opt in, but we intend to remove it for 0.15.
+  - Linux: If still using GTK, window close event quits standalone
+  - Windows: Use default entry point, unicode argv
+  - Windows: Fix clobbering loaded audio API
+
+- WCLAP
+  - WASI-SDK support for WClap
+  - WCLap Max Memory 4gb -> 2gb
+  - Factor emscripten/wasi toolchains to more common code
+
+
+# 0.13.0 (July 2025)
 
 0.13.0 includes a set of new extensions and bugfixes, especially for threading
 edge cases, which have arisen as we used the wrapper in more production environments.
