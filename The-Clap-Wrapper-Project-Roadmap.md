@@ -6,7 +6,7 @@
 
 # Next Steps
 
-* AAX Wrapper is not started yet
+* AAX Wrapper is nearly finished
 * AUv3 Wrapper is not started yet
 * Polish standalone wrapper so it can be used as instrument in a MIDI environment
 
